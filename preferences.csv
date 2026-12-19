@@ -1,0 +1,9 @@
+pid,group,pilot,preference,preferred_assistant,why,background_age,background_shopOnline,background_aiUse,background_aiShopping
+P01,A,no,autonomous,B,"Allowed me to find what the usual products are, making it easier for me to compare with the ones that I selected after I created a board myself.",18–24,Monthly,Weekly,Yes
+P02,B,no,none,no preference,"Usually when we try to look for a product, we do have a preference and most of the time, we would prefer to  have control over choosing at least to a certain extend. this depends on how fond we are of the item of interest. If the assistant can detect  the persons interest and how fond they are in making choices, this can be dealt with.",18–24,Rarely,Weekly,No
+P03,A,no,autonomous,B,gave me three different scenarios and recommendations according to each scenario so i didn't have to start from beginning like the first assistant and could just work on top of its pre existing work,18–24,Monthly,Daily,No
+P04,B,no,involved,A,Going through each feature personally gave me a better sense of control over my preferences and allowed me to ensure the features I wanted on the product were guaranteed and not missed out on whilst searching for recommendations.,18–24,Monthly,Daily,No
+P05,A,no,autonomous,B,I think an initial recommendation helps me get a rough position to start from that includes major dimensions that I might not be aware of when it comes to that product specifically.,18–24,Monthly,Daily,Yes
+P06,B,no,autonomous,B,"Gives me a starting point to build off of, and use as reference for curating my own preferences.",18–24,Rarely,Daily,No
+P07,A,no,involved,A,The overall visibility of options and control over your requirements,18–24,Weekly,Weekly,No
+P08,B,no,involved,A,"It gave me more control over the constraints which i had. Although assistant B gave me recommendations for different scenarios based on my priorities, none of them truly felt like what i would get in that situation.",18–24,Weekly,Daily,Yes
